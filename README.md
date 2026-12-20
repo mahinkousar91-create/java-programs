@@ -31,6 +31,7 @@ My Java programs and practice problems while learning Java.
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/mahinkousar91-create/java-programs/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/mahinkousar91-create/java-programs/tree/main/1052-grumpy-bookstore-owner/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1929-concatenation-of-array](https://github.com/mahinkousar91-create/java-programs/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -57,6 +58,7 @@ My Java programs and practice problems while learning Java.
 | [0523-continuous-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +108,7 @@ My Java programs and practice problems while learning Java.
 | [0219-contains-duplicate-ii](https://github.com/mahinkousar91-create/java-programs/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/mahinkousar91-create/java-programs/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/mahinkousar91-create/java-programs/tree/main/1052-grumpy-bookstore-owner/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mahinkousar91-create/java-programs/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -114,6 +117,7 @@ My Java programs and practice problems while learning Java.
 | [0066-plus-one](https://github.com/mahinkousar91-create/java-programs/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0268-missing-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -147,4 +151,5 @@ My Java programs and practice problems while learning Java.
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/mahinkousar91-create/java-programs/tree/main/0724-find-pivot-index/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 <!---LeetCode Topics End-->
