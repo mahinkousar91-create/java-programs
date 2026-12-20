@@ -28,6 +28,7 @@ My Java programs and practice problems while learning Java.
 | [0643-maximum-average-subarray-i](https://github.com/mahinkousar91-create/java-programs/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0724-find-pivot-index](https://github.com/mahinkousar91-create/java-programs/tree/main/0724-find-pivot-index/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/mahinkousar91-create/java-programs/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/mahinkousar91-create/java-programs/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/mahinkousar91-create/java-programs/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1929-concatenation-of-array](https://github.com/mahinkousar91-create/java-programs/tree/main/1929-concatenation-of-array/) | Easy |
@@ -55,6 +56,7 @@ My Java programs and practice problems while learning Java.
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mahinkousar91-create/java-programs/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,4 +146,5 @@ My Java programs and practice problems while learning Java.
 | [0523-continuous-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/mahinkousar91-create/java-programs/tree/main/0724-find-pivot-index/) | Easy |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 <!---LeetCode Topics End-->
