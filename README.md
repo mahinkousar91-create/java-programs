@@ -30,6 +30,7 @@ My Java programs and practice problems while learning Java.
 | [0905-sort-array-by-parity](https://github.com/mahinkousar91-create/java-programs/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/mahinkousar91-create/java-programs/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/mahinkousar91-create/java-programs/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1929-concatenation-of-array](https://github.com/mahinkousar91-create/java-programs/tree/main/1929-concatenation-of-array/) | Easy |
@@ -76,6 +77,7 @@ My Java programs and practice problems while learning Java.
 | [0035-search-insert-position](https://github.com/mahinkousar91-create/java-programs/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +109,7 @@ My Java programs and practice problems while learning Java.
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/mahinkousar91-create/java-programs/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/mahinkousar91-create/java-programs/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/mahinkousar91-create/java-programs/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mahinkousar91-create/java-programs/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
@@ -151,5 +154,6 @@ My Java programs and practice problems while learning Java.
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/mahinkousar91-create/java-programs/tree/main/0724-find-pivot-index/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/mahinkousar91-create/java-programs/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 <!---LeetCode Topics End-->
