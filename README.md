@@ -14,6 +14,7 @@ My Java programs and practice problems while learning Java.
 | [0088-merge-sorted-array](https://github.com/mahinkousar91-create/java-programs/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/mahinkousar91-create/java-programs/tree/main/0169-majority-element/) | Easy |
+| [0209-minimum-size-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/mahinkousar91-create/java-programs/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -76,6 +77,7 @@ My Java programs and practice problems while learning Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/mahinkousar91-create/java-programs/tree/main/0035-search-insert-position/) | Easy |
+| [0209-minimum-size-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/mahinkousar91-create/java-programs/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -108,6 +110,7 @@ My Java programs and practice problems while learning Java.
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/mahinkousar91-create/java-programs/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/mahinkousar91-create/java-programs/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/mahinkousar91-create/java-programs/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -151,6 +154,7 @@ My Java programs and practice problems while learning Java.
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/mahinkousar91-create/java-programs/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/mahinkousar91-create/java-programs/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mahinkousar91-create/java-programs/tree/main/0560-subarray-sum-equals-k/) | Medium |
